@@ -1,7 +1,7 @@
 {
   "version": "1",
   "exportedAt": "2026-05-05T00:00:00.000Z",
-  "count": 12,
+  "count": 13,
   "links": [
     {
       "slug": "wx-resource",
@@ -86,6 +86,13 @@
       "title": "B站首关：AI 自媒体体验课",
       "description": "B站首次关注自动回复中的千聊体验课/系统课入口。",
       "comment": "Source: Bilibili follow auto reply. Target: Qianliao course."
+    },
+    {
+      "slug": "e94b",
+      "url": "https://www.banpie.info/resources/greenbook-e94-second-brain-starter/?utm_source=bilibili&utm_medium=video_desc&utm_campaign=e94&utm_content=resource",
+      "title": "E94 B站模板领取",
+      "description": "E94《我的 AI 很鸡婆》B站简介与置顶评论模板领取短链。",
+      "comment": "Source: E94 Bilibili video desc & pinned comment."
     }
   ]
 }
